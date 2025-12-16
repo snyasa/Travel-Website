@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Montserrat:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header id="home">
+        <nav class="navbar">
+            <div class="logo">Travellio</div>
+            <div class="hamburger">☰</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hero">
+        <h2>Travel Made Timeless with Travellio</h2>
+        <p>Your gateway to breathtaking destinations and unforgettable adventures</p>
+        <a href="#destinations" class="btn">Explore Now</a>
+        </div>
+    </header>
+    <main>
+        <section id="destinations">
+              <h2>Top Destinations</h2>
+              <div class="destinations-container">
+                <div class="destination-card">
+                    <img src="images/anthony-delanoix-QAwciFlS1g4-unsplash.jpg" alt="">
+                    <h3>Paris</h3>
+                    <p>The City of Lights & Love</p>
+                    <a href="#packages" class="btn">Explore</a>
+                </div>
+                <div class="destination-card">
+                 <img src="images/aron-visuals-1kdIG_258bU-unsplash.jpg" alt="Bali">
+                 <h3>Bali</h3>
+                 <p>Tropical Paradise Awaits</p>
+                 <a href="#packages" class="btn">Explore</a>
+                </div>
+                <div class="destination-card">
+                <img src="images/david-rodrigo-Fr6zexbmjmc-unsplash.jpg" alt="Dubai">
+                 <h3>Dubai</h3>
+               <p>Luxury Meets Adventure</p>
+               <a href="#packages" class="btn">Explore</a>
+             </div>
+             <div class="destination-card">
+                <img src="images/abhishek-sagar-CW_4svAlHdw-unsplash.jpg" alt="Dubai">
+                 <h3>India</h3>
+               <p>The Royal Pink City</p>
+               <a href="#packages" class="btn">Explore</a>
+             </div>
+             <div class="destination-card">
+                <img src="images/evgeny-tchebotarev-ZPQE4XssoBc-unsplash.jpg" alt="Dubai">
+                 <h3>USA</h3>
+               <p>The City That Never Sleeps</p>
+               <a href="#packages" class="btn">Explore</a>
+             </div>
+             <div class="destination-card">
+                <img src="images/photoholgic-jK9dT34TfuI-unsplash.jpg" alt="Dubai">
+                 <h3>Auatralia</h3>
+               <p>Harbour Views & Adventure</p>
+               <a href="#packages" class="btn">Explore</a>
+             </div>
+          </div>
+        </section>
+        <!-- Packages -->
+<section id="packages">
+    <h2>Our Travel Packages</h2>
+    <div class="packages-container">
+        <div class="package-card">
+            <h3>Romantic Paris Getaway</h3>
+            <p>5 Nights • Eiffel Tower Tour • Luxury Hotel</p>
+            <p class="price">$1,200</p>
+            <button class="btn book-btn">Book Now</button>
+        </div>
+        <div class="package-card">
+            <h3>Bali Adventure</h3>
+            <p>7 Nights • Beach Resort • Water Sports</p>
+            <p class="price">$1,000</p>
+            <button class="btn book-btn">Book Now</button>
+        </div>
+        <div class="package-card">
+            <h3>Dubai Luxury Escape</h3>
+            <p>4 Nights • Desert Safari • Shopping Spree</p>
+            <p class="price">$1,400</p>
+            <button class="btn book-btn">Book Now</button>
+        </div>
+        <div class="package-card">
+            <h3>Jaipur Royal Retreat</h3>
+            <p>3 Nights • Palace Stay • Heritage Tour</p>
+            <p class="price">$800</p>
+            <button class="btn book-btn">Book Now</button>
+        </div>
+        <div class="package-card">
+            <h3>USA City Lights</h3>
+            <p>6 Nights • New York Tour • Broadway Show</p>
+            <p class="price">$2,000</p>
+            <button class="btn book-btn">Book Now</button>
+        </div>
+        <div class="package-card">
+            <h3>Sydney Harbour Escape</h3>
+            <p>5 Nights • Opera House Visit • Beach Relaxation</p>
+            <p class="price">$1,500</p>
+            <button class="btn book-btn">Book Now</button>
+        </div>
+    </div>
+</section>
+    <!-- Booking Form Section -->
+<section id="booking" style="display:none; padding:50px; text-align:center;">
+  <h2>Book Your Trip</h2>
+  <form id="bookingForm">
+    <input type="text" id="name" placeholder="Your Name" required><br><br>
+    <input type="email" id="email" placeholder="Your Email" required><br><br>
+    <input type="text" id="package" placeholder="Selected Package" readonly><br><br>
+    <input type="text" id="price" placeholder="Package Price" readonly><br><br>
+
+    <button type="submit" class="btn">Confirm Booking</button>
+  </form>
+  <p id="confirmationMessage" style="display:none; color:green; font-weight:bold;"></p>
+</section>
+<section id="bookings" style="display: none;">
+  <h2>Your Bookings</h2>
+  <ul id="booking-list"></ul>
+  <button onclick="showBookings()" class="btn">Show My Bookings</button>
+</section>
+<section id="gallery">
+  <h2>Travel Gallery</h2>
+  <div class="gallery-container">
+    <img src="images/sean-oulashin-KMn4VEeEPR8-unsplash.jpg" alt="Beach">
+    <img src="images/tobias-keller-73F4pKoUkM0-unsplash.jpg" alt="Mountains">
+    <img src="images/jannes-glas-hgxAdNZ_ccg-unsplash.jpg" alt="City Lights">
+    <img src="images/harshil-gudka-kfxEUCTUeyg-unsplash.jpg" alt="Safari">
+    <img src="images/vivek-if7RM3fcxwM-unsplash.jpg" alt="Temple">
+    <img src="images/robert-lukeman-PH0HYjsf2n8-unsplash.jpg" alt="Waterfall">
+  </div>
+</section>
+<section id="contact" style="padding:50px; background:#f8f9fa; text-align:center;">
+  <h2>Contact Us</h2>
+  <form style="max-width:500px; margin:0 auto; text-align:left;">
+    <input type="text" placeholder="Your Name" required style="width:100%; padding:10px; margin:10px 0;"><br>
+    <input type="email" placeholder="Your Email" required style="width:100%; padding:10px; margin:10px 0;"><br>
+    <textarea placeholder="Your Message" required style="width:100%; padding:10px; margin:10px 0;"></textarea><br>
+
+    <label style="font-weight:bold;">Rate Us:</label>
+    <div class="stars">
+      <input type="radio" id="star5" name="rating" value="5" required>
+      <label for="star5"><i class="fa-solid fa-star"></i></label>
+      <input type="radio" id="star4" name="rating" value="4">
+      <label for="star4"><i class="fa-solid fa-star"></i></label>
+      <input type="radio" id="star3" name="rating" value="3">
+      <label for="star3"><i class="fa-solid fa-star"></i></label>
+      <input type="radio" id="star2" name="rating" value="2">
+      <label for="star2"><i class="fa-solid fa-star"></i></label>
+      <input type="radio" id="star1" name="rating" value="1">
+      <label for="star1"><i class="fa-solid fa-star"></i></label>
+    </div>
+
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+</section>
+<!-- Footer Section -->
+<footer style="background:#222; color:#fff; text-align:center; padding:20px; margin-top:30px;">
+  <div style="margin-bottom:10px;">
+    <a href="#" style="color:#fff; margin:0 10px; font-size:1.2rem;">
+      <i class="fa-brands fa-facebook"></i>
+    </a>
+    <a href="#" style="color:#fff; margin:0 10px; font-size:1.2rem;">
+      <i class="fa-brands fa-twitter"></i>
+    </a>
+    <a href="#" style="color:#fff; margin:0 10px; font-size:1.2rem;">
+      <i class="fa-brands fa-instagram"></i>
+    </a>
+    <a href="#" style="color:#fff; margin:0 10px; font-size:1.2rem;">
+      <i class="fa-brands fa-linkedin"></i>
+    </a>
+  </div>
+  <p style="margin:0;">&copy; 2025 Travel Explorer. All rights reserved.</p>
+</footer>
+
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
